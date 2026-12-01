@@ -1,0 +1,10 @@
+{
+  "name": "Wrytole Report System",
+  "short_name": "Wrytole Reports",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f1f8ff",
+  "theme_color": "#17466b",
+  "description": "Offline school report and learner records application."
+}
